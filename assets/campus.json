@@ -1,0 +1,162 @@
+{
+  "id": "lpu-campus",
+  "name": "LPU Navigator",
+  "subtitle": "Explore your campus",
+  "accentColor": "#2563EB",
+  "buildings": [
+    {
+      "id": "sample-block-a",
+      "name": "Academic Block A",
+      "blockNumber": "A-01",
+      "description": "Demo building record. Replace with verified campus information.",
+      "category": "Academic",
+      "mapX": 0.22,
+      "mapY": 0.3,
+      "facilities": [
+        "Classrooms",
+        "Faculty offices"
+      ],
+      "floors": [
+        {
+          "id": "ground",
+          "name": "Ground Floor",
+          "rooms": [
+            {
+              "id": "a-g-001",
+              "number": "G-001",
+              "name": "Department Office",
+              "purpose": "Department enquiries",
+              "department": "Sample Department",
+              "inCharge": "",
+              "contact": "",
+              "hours": "",
+              "verified": false
+            },
+            {
+              "id": "a-g-002",
+              "number": "G-002",
+              "name": "Classroom",
+              "purpose": "Teaching and lectures",
+              "department": "Academic",
+              "inCharge": "",
+              "contact": "",
+              "hours": "",
+              "verified": false
+            }
+          ]
+        },
+        {
+          "id": "first",
+          "name": "First Floor",
+          "rooms": [
+            {
+              "id": "a-1-101",
+              "number": "101",
+              "name": "Computer Lab",
+              "purpose": "Practical sessions",
+              "department": "Computer Science",
+              "inCharge": "",
+              "contact": "",
+              "hours": "",
+              "verified": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sample-library",
+      "name": "Library",
+      "blockNumber": "LIB-01",
+      "description": "Demo library record. Confirm exact location and details.",
+      "category": "Library",
+      "mapX": 0.52,
+      "mapY": 0.23,
+      "facilities": [
+        "Reading area",
+        "Study spaces"
+      ],
+      "floors": [
+        {
+          "id": "library-ground",
+          "name": "Ground Floor",
+          "rooms": [
+            {
+              "id": "lib-help",
+              "number": "L-001",
+              "name": "Help Desk",
+              "purpose": "Library assistance",
+              "department": "Library",
+              "inCharge": "",
+              "contact": "",
+              "hours": "",
+              "verified": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sample-admin",
+      "name": "Administration Office",
+      "blockNumber": "ADM-01",
+      "description": "Demo record for administration. Replace with verified details.",
+      "category": "Administration",
+      "mapX": 0.73,
+      "mapY": 0.43,
+      "facilities": [
+        "General enquiries"
+      ],
+      "floors": [
+        {
+          "id": "admin-ground",
+          "name": "Ground Floor",
+          "rooms": [
+            {
+              "id": "admin-help",
+              "number": "A-100",
+              "name": "Enquiry Desk",
+              "purpose": "General campus enquiries",
+              "department": "Administration",
+              "inCharge": "",
+              "contact": "",
+              "hours": "",
+              "verified": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sample-student-services",
+      "name": "Student Services",
+      "blockNumber": "SS-01",
+      "description": "Demo record for student services. Confirm actual location.",
+      "category": "Student Services",
+      "mapX": 0.38,
+      "mapY": 0.57,
+      "facilities": [
+        "Student support"
+      ],
+      "floors": [
+        {
+          "id": "ss-ground",
+          "name": "Ground Floor",
+          "rooms": [
+            {
+              "id": "ss-lost-found",
+              "number": "S-001",
+              "name": "Lost & Found Desk",
+              "purpose": "Report or enquire about lost items",
+              "department": "Student Services",
+              "inCharge": "",
+              "contact": "",
+              "hours": "",
+              "verified": false
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
