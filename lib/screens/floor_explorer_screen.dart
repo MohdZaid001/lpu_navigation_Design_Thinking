@@ -25,13 +25,20 @@ class _FloorExplorerScreenState extends State<FloorExplorerScreen> {
     final floorMatches = building.floors.where((f) => f.id == _floorId);
     final floor = floorMatches.isEmpty ? null : floorMatches.first;
     return Scaffold(
-      appBar: AppBar(title: Text('${building.blockNumber} · Floor plan')),
+      appBar: AppBar(title: Text('${building.name} (${building.blockNumber})')),
       body: Column(children: [
+        Padding(
+          padding: const EdgeInsets.symmetric(horizontal: 20),
+          child: Container(height: 150, width: double.infinity,  decoration: BoxDecoration(
+            color: const Color(0xFFEAF0FF), borderRadius: BorderRadius.circular(22)),
+            child: const Icon(Icons.apartment_rounded, size: 70, color: Color(0xFF2563EB))),
+        ),
+        const SizedBox(height: 18),
         if (building.floors.isNotEmpty)
           Padding(padding: const EdgeInsets.fromLTRB(16, 8, 16, 8),
             child: DropdownButtonFormField<String>(
               initialValue: floor?.id,
-              decoration: const InputDecoration(labelText: 'Select floor'),
+              decoration: InputDecoration(labelText: 'Select floor (${building.floors.length})',labelStyle: TextStyle(color: Colors.grey[600])),
               items: building.floors.map((f) => DropdownMenuItem(value: f.id, child: Text(f.name))).toList(),
               onChanged: (value) => setState(() => _floorId = value),
             )),
@@ -42,24 +49,13 @@ class _FloorExplorerScreenState extends State<FloorExplorerScreen> {
                 padding: const EdgeInsets.all(16),
                 decoration: BoxDecoration(color: const Color(0xFFF5F6F8), borderRadius: BorderRadius.circular(20)),
                 child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                  Text(floor.name, style: Theme.of(context).textTheme.titleLarge),
-                  const SizedBox(height: 8),
-                  const Text('2D room directory · schematic view'),
-                  const SizedBox(height: 14),
+                  // Text(floor.name, style: Theme.of(context).textTheme.titleLarge),
+                   Text('Total Rooms: ${floor.rooms.length}', style: TextStyle(fontSize: 12, color: Colors.grey[600])),
+                   const SizedBox(height: 14),
                   if (floor.rooms.isEmpty) const Text('No rooms added to this floor.')
-                  else Wrap(spacing: 8, runSpacing: 8, children: floor.rooms.map((r) => _RoomTile(room: r, onTap: () => _showRoom(context, building, floor, r))).toList()),
+                  else Wrap(spacing: 6, runSpacing: 6, children: floor.rooms.map((r) => _RoomTile(room: r, onTap: () => _showRoom(context, building, floor, r))).toList()),
                 ]),
-              ),
-              const SizedBox(height: 18),
-              Text('Room directory', style: Theme.of(context).textTheme.titleLarge),
-              const SizedBox(height: 8),
-              ...floor.rooms.map((r) => Card(child: ListTile(
-                leading: const Icon(Icons.meeting_room_outlined, color: Color(0xFF2563EB)),
-                title: Text('${r.number} · ${r.name}'),
-                subtitle: Text(r.purpose.isEmpty ? 'Purpose not specified' : r.purpose),
-                trailing: const Icon(Icons.chevron_right_rounded),
-                onTap: () => _showRoom(context, building, floor, r),
-              ))),
+              ),             
             ])),
       ]),
     );
@@ -105,7 +101,7 @@ class _RoomTile extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) => SizedBox(
-    width: 112, height: 76,
+    width: 100, height: 66,
     child: Material(
       color: Colors.white,
       shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(12), side: const BorderSide(color: Color(0xFFDCE2EB))),
