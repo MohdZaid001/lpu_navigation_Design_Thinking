@@ -175,9 +175,6 @@ class _HomeScreenState extends State<HomeScreen> {
               ),
             ),
 
-            // TRANSPARENT HEADER
-            // Title and heading remain visible.
-            // Only the header background is transparent.
             Positioned(
               top: 0,
               left: 0,
@@ -208,6 +205,7 @@ class _HomeScreenState extends State<HomeScreen> {
                           ),
                           child: const Icon(
                             Icons.explore_rounded,
+                            size: 32,
                             color: Color(0xFF2563EB),
                           ),
                         ),
