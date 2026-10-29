@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
+import 'package:lpu_navigator/screens/floor_explorer_screen.dart';
 import '../models/room.dart';
 import '../services/campus_repository.dart';
-import 'building_detail_screen.dart';
 
 class SearchScreen extends StatefulWidget {
   const SearchScreen({super.key, required this.repository, this.initialQuery = ''});
@@ -66,7 +66,7 @@ class _SearchScreenState extends State<SearchScreen> {
                   subtitle: Text([b.blockNumber, if (roomMatches.isNotEmpty) roomMatches.take(2).join(', ')].where((s) => s.isNotEmpty).join(' · ')),
                   trailing: const Icon(Icons.chevron_right_rounded),
                   onTap: () => Navigator.push(context, MaterialPageRoute(builder: (_) =>
-                    BuildingDetailScreen(repository: widget.repository, buildingId: b.id))),
+                    FloorExplorerScreen(repository: widget.repository, buildingId: b.id))),
                 ));
               },
             )),

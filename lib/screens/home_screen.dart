@@ -1,10 +1,10 @@
 import 'package:flutter/material.dart';
 import 'package:lpu_navigator/screens/account_screen.dart';
+import 'package:lpu_navigator/screens/floor_explorer_screen.dart';
 import '../models/building.dart';
 import '../services/campus_repository.dart';
 import '../widgets/campus_map_painter.dart';
 import '../widgets/search_bar_widget.dart';
-import 'building_detail_screen.dart';
 import 'search_screen.dart';
 
 class HomeScreen extends StatefulWidget {
@@ -83,7 +83,7 @@ class _HomeScreenState extends State<HomeScreen> {
     Navigator.push(
       context,
       MaterialPageRoute(
-        builder: (_) => BuildingDetailScreen(
+        builder: (_) => FloorExplorerScreen(
           repository: widget.repository,
           buildingId: building.id,
         ),
