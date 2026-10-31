@@ -153,8 +153,6 @@ class _EditorScreenState extends State<EditorScreen> {
     final number = TextEditingController(text: existing?.number ?? '');
     final name = TextEditingController(text: existing?.name ?? '');
     final purpose = TextEditingController(text: existing?.purpose ?? '');
-    final department = TextEditingController(text: existing?.department ?? '');
-    final inCharge = TextEditingController(text: existing?.inCharge ?? '');
     final contact = TextEditingController(text: existing?.contact ?? '');
     final hours = TextEditingController(text: existing?.hours ?? '');
     var verified = existing?.verified ?? false;
@@ -164,8 +162,6 @@ class _EditorScreenState extends State<EditorScreen> {
         TextField(controller: number, decoration: const InputDecoration(labelText: 'Room number *')),
         TextField(controller: name, decoration: const InputDecoration(labelText: 'Room / office name *')),
         TextField(controller: purpose, decoration: const InputDecoration(labelText: 'Purpose / description'), maxLines: 2),
-        TextField(controller: department, decoration: const InputDecoration(labelText: 'Department')),
-        TextField(controller: inCharge, decoration: const InputDecoration(labelText: 'In-charge')),
         TextField(controller: contact, decoration: const InputDecoration(labelText: 'Official contact')),
         TextField(controller: hours, decoration: const InputDecoration(labelText: 'Opening hours')),
         CheckboxListTile(contentPadding: EdgeInsets.zero, value: verified, onChanged: (v) => setDialogState(() => verified = v ?? false), title: const Text('Information verified')),
@@ -182,8 +178,6 @@ class _EditorScreenState extends State<EditorScreen> {
       room.number = number.text.trim();
       room.name = name.text.trim();
       room.purpose = purpose.text.trim();
-      room.department = department.text.trim();
-      room.inCharge = inCharge.text.trim();
       room.contact = contact.text.trim();
       room.hours = hours.text.trim();
       room.verified = verified;
@@ -194,7 +188,7 @@ class _EditorScreenState extends State<EditorScreen> {
         await widget.repository.updateRoom(building.id, floor.id, room);
       }
     }
-    for (final c in [number, name, purpose, department, inCharge, contact, hours]) { c.dispose(); }
+    for (final c in [number, name, purpose, contact, hours]) { c.dispose(); }
   }
 
   Future<void> _confirmDelete(String message, Future<void> Function() action) async {

@@ -26,8 +26,6 @@
               "number": "G-001",
               "name": "Department Office",
               "purpose": "Department enquiries",
-              "department": "Sample Department",
-              "inCharge": "",
               "contact": "",
               "hours": "",
               "verified": false
@@ -37,8 +35,6 @@
               "number": "G-002",
               "name": "Classroom",
               "purpose": "Teaching and lectures",
-              "department": "Academic",
-              "inCharge": "",
               "contact": "",
               "hours": "",
               "verified": false
@@ -54,8 +50,6 @@
               "number": "101",
               "name": "Computer Lab",
               "purpose": "Practical sessions",
-              "department": "Computer Science",
-              "inCharge": "",
               "contact": "",
               "hours": "",
               "verified": false
@@ -86,8 +80,6 @@
               "number": "L-001",
               "name": "Help Desk",
               "purpose": "Library assistance",
-              "department": "Library",
-              "inCharge": "",
               "contact": "",
               "hours": "",
               "verified": false
@@ -117,8 +109,6 @@
               "number": "A-100",
               "name": "Enquiry Desk",
               "purpose": "General campus enquiries",
-              "department": "Administration",
-              "inCharge": "",
               "contact": "",
               "hours": "",
               "verified": false
@@ -148,8 +138,6 @@
               "number": "S-001",
               "name": "Lost & Found Desk",
               "purpose": "Report or enquire about lost items",
-              "department": "Student Services",
-              "inCharge": "",
               "contact": "",
               "hours": "",
               "verified": false

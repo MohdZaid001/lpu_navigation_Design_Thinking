@@ -4,19 +4,15 @@ class CampusRoom {
     required this.number,
     required this.name,
     this.purpose = '',
-    this.department = '',
-    this.inCharge = '',
     this.contact = '',
     this.hours = '',
-    this.verified = false,
+    this.verified = true,
   });
 
   String id;
   String number;
   String name;
   String purpose;
-  String department;
-  String inCharge;
   String contact;
   String hours;
   bool verified;
@@ -26,8 +22,6 @@ class CampusRoom {
     number: json['number']?.toString() ?? '',
     name: json['name']?.toString() ?? '',
     purpose: json['purpose']?.toString() ?? '',
-    department: json['department']?.toString() ?? '',
-    inCharge: json['inCharge']?.toString() ?? '',
     contact: json['contact']?.toString() ?? '',
     hours: json['hours']?.toString() ?? '',
     verified: json['verified'] == true,
@@ -35,7 +29,7 @@ class CampusRoom {
 
   Map<String, dynamic> toJson() => {
     'id': id, 'number': number, 'name': name, 'purpose': purpose,
-    'department': department, 'inCharge': inCharge, 'contact': contact,
+    'contact': contact,
     'hours': hours, 'verified': verified,
   };
 }

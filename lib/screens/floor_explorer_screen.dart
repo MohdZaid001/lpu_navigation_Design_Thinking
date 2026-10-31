@@ -40,7 +40,7 @@ class _FloorExplorerScreenState extends State<FloorExplorerScreen> {
     final floorMatches = building.floors.where((f) => f.id == _floorId);
     final floor = floorMatches.isEmpty ? null : floorMatches.first;
     return Scaffold(
-      appBar: AppBar(title: Text('${building.name} (${building.blockNumber})')),
+      appBar: AppBar(title: Text(building.blockNumber.isNotEmpty ? '${building.name}  (${building.blockNumber})' : building.name)),
       body: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
@@ -120,7 +120,6 @@ class _FloorExplorerScreenState extends State<FloorExplorerScreen> {
                         child: Column(
                           crossAxisAlignment: CrossAxisAlignment.start,
                           children: [
-                            // Text(floor.name, style: Theme.of(context).textTheme.titleLarge),
                             Text(
                               'Total Rooms: ${floor.rooms.length}',
                               style: TextStyle(
@@ -185,28 +184,26 @@ class _FloorExplorerScreenState extends State<FloorExplorerScreen> {
               Text(room.name, style: Theme.of(ctx).textTheme.headlineMedium),
               const SizedBox(height: 5),
               Text(
-                '${building.blockNumber} · ${floor.name} · ${room.number}',
+                '${floor.name} · ${room.number}',
                 style: Theme.of(ctx).textTheme.bodySmall,
               ),
               const SizedBox(height: 16),
               _detailRow('Purpose', room.purpose),
-              _detailRow('Department', room.department),
-              _detailRow('In-charge', room.inCharge),
-              _detailRow('Official contact', room.contact),
-              _detailRow('Hours', room.hours),
+                          _detailRow('Open', room.hours),
+              _detailRow('Contact', room.contact),
               const SizedBox(height: 12),
               Row(
                 children: [
                   Icon(
-                    room.verified ? Icons.verified_rounded : Icons.info_outline,
+                    room.verified ? null : Icons.info_outline,
                     color: room.verified ? Colors.green : Colors.orange,
                   ),
                   const SizedBox(width: 8),
                   Expanded(
                     child: Text(
                       room.verified
-                          ? 'Information marked as verified'
-                          : 'Information not yet verified',
+                          ? ''
+                          : 'This Information maybe not yet verified',
                     ),
                   ),
                 ],
@@ -225,9 +222,9 @@ class _FloorExplorerScreenState extends State<FloorExplorerScreen> {
       children: [
         SizedBox(
           width: 112,
-          child: Text(label, style: const TextStyle(color: Color(0xFF687080))),
+          child: Text(value.isNotEmpty ? label : '', style: const TextStyle(color: Color(0xFF687080))),
         ),
-        Expanded(child: Text(value.isEmpty ? 'Not provided' : value)),
+        Expanded(child: Text(value.isEmpty ? '' : value)),
       ],
     ),
   );

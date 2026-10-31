@@ -75,6 +75,6 @@ class _SearchScreenState extends State<SearchScreen> {
   }
 
   bool _roomMatches(CampusRoom r, String q) => [
-    r.number, r.name, r.purpose, r.department, r.inCharge,
+    r.number, r.name, r.purpose,
   ].any((s) => s.toLowerCase().contains(q));
 }
