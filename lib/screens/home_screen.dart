@@ -3,7 +3,6 @@ import 'package:lpu_navigator/screens/account_screen.dart';
 import 'package:lpu_navigator/screens/floor_explorer_screen.dart';
 import '../models/building.dart';
 import '../services/campus_repository.dart';
-import '../widgets/campus_map_painter.dart';
 import '../widgets/search_bar_widget.dart';
 import 'search_screen.dart';
 
@@ -23,8 +22,12 @@ class _HomeScreenState extends State<HomeScreen> {
 
   final TransformationController _mapController = TransformationController();
 
-  static const double _mapWidth = 1200;
-  static const double _mapHeight = 1400;
+  static const int _tileRows = 2;
+  static const int _tileColumns = 3;
+  static const double _tileSize = 1648;
+
+  static const double _mapWidth = _tileColumns * _tileSize;
+  static const double _mapHeight = _tileRows * _tileSize;
 
   @override
   void initState() {
@@ -49,7 +52,7 @@ class _HomeScreenState extends State<HomeScreen> {
     final current = _mapController.value;
     final currentScale = current.getMaxScaleOnAxis();
 
-    final nextScale = (currentScale * factor).clamp(0.25, 3.0).toDouble();
+    final nextScale = (currentScale * factor).clamp(0.3, 8.0).toDouble();
 
     _mapController.value = current.clone()..scale(nextScale / currentScale);
   }
@@ -123,23 +126,49 @@ class _HomeScreenState extends State<HomeScreen> {
                       transformationController: _mapController,
                       constrained: false,
                       alignment: Alignment.topLeft,
-                      minScale: 0.25,
-                      maxScale: 3.0,
-                      boundaryMargin: const EdgeInsets.all(200),
+                      minScale: 0.3,
+                      maxScale: 8.0,
                       clipBehavior: Clip.hardEdge,
                       child: SizedBox(
                         width: _mapWidth,
                         height: _mapHeight,
                         child: Stack(
                           children: [
-                            Positioned.fill(
-                              child: CustomPaint(
-                                painter: CampusMapPainter(
-                                  buildings: buildings,
-                                  selectedId: _selectedId,
+                            // NUMBERED MAP TILES: 1.jpg, 2.jpg ... 16.jpg
+                            for (int row = 0; row < _tileRows; row++)
+                              for (int column = 0; column < _tileColumns; column++)
+                                Positioned(
+                                  left: column * _tileSize,
+                                  top: row * _tileSize,
+                                  width: _tileSize,
+                                  height: _tileSize,
+                                  child: Image.asset(
+                                    'assets/map_tiles/${row * _tileColumns + column + 1}.png',
+                                    width: _tileSize,
+                                    height: _tileSize,
+                                    fit: BoxFit.fill,
+                                    gaplessPlayback: true,
+                                    filterQuality: FilterQuality.high,
+                                    errorBuilder: (context, error, stackTrace) {
+                                      final tileNumber = row * _tileColumns + column + 1;
+                                      return DecoratedBox(
+                                        decoration: BoxDecoration(
+                                          color: const Color(0xFFE8E8E8),
+                                          border: Border.all(
+                                            color: Colors.red.withValues(alpha: 0.4),
+                                          ),
+                                        ),
+                                        child: Center(
+                                          child: Text(
+                                            'Missing tile $tileNumber.jpg',
+                                            textAlign: TextAlign.center,
+                                            style: const TextStyle(color: Colors.red),
+                                          ),
+                                        ),
+                                      );
+                                    },
+                                  ),
                                 ),
-                              ),
-                            ),
 
                             // BUILDING TAP AREAS
                             for (final building in buildings)
@@ -155,7 +184,7 @@ class _HomeScreenState extends State<HomeScreen> {
                                 width: 104,
                                 height: 48,
                                 child: Material(
-                                  color: Colors.transparent,
+                                  color: Colors.black,
                                   child: InkWell(
                                     borderRadius: BorderRadius.circular(12),
                                     onTap: () => _selectBuilding(building),
