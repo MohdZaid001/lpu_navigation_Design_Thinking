@@ -1,17 +1,5 @@
 import 'package:flutter/material.dart';
 
-/// Displays a campus map made from equally-sized image tiles.
-///
-/// Assumptions:
-/// - Tile files are named 1.jpg, 2.jpg, 3.jpg ...
-/// - Tiles are ordered left-to-right, then top-to-bottom.
-/// - Every tile has the same dimensions.
-/// - [columns] and [rows] describe the tile grid.
-///
-/// Example asset layout:
-/// assets/map_tiles/1.jpg
-/// assets/map_tiles/2.jpg
-/// assets/map_tiles/3.jpg
 class TiledCampusMap extends StatelessWidget {
   const TiledCampusMap({
     super.key,
@@ -112,8 +100,6 @@ class TiledCampusMap extends StatelessWidget {
                       ),
                     ),
 
-                // Add interactive buildings / markers above the tiles.
-                // Overlay widgets must use this same map coordinate space.
                 ...overlays,
               ],
             ),

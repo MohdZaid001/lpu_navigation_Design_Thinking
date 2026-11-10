@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:lpu_navigator/screens/account_screen.dart';
 import 'package:lpu_navigator/screens/floor_explorer_screen.dart';
+
 import '../models/building.dart';
 import '../services/campus_repository.dart';
 import '../widgets/search_bar_widget.dart';
@@ -136,7 +137,11 @@ class _HomeScreenState extends State<HomeScreen> {
                           children: [
                             // NUMBERED MAP TILES: 1.jpg, 2.jpg ... 16.jpg
                             for (int row = 0; row < _tileRows; row++)
-                              for (int column = 0; column < _tileColumns; column++)
+                              for (
+                                int column = 0;
+                                column < _tileColumns;
+                                column++
+                              )
                                 Positioned(
                                   left: column * _tileSize,
                                   top: row * _tileSize,
@@ -150,19 +155,24 @@ class _HomeScreenState extends State<HomeScreen> {
                                     gaplessPlayback: true,
                                     filterQuality: FilterQuality.high,
                                     errorBuilder: (context, error, stackTrace) {
-                                      final tileNumber = row * _tileColumns + column + 1;
+                                      final tileNumber =
+                                          row * _tileColumns + column + 1;
                                       return DecoratedBox(
                                         decoration: BoxDecoration(
                                           color: const Color(0xFFE8E8E8),
                                           border: Border.all(
-                                            color: Colors.red.withValues(alpha: 0.4),
+                                            color: Colors.red.withValues(
+                                              alpha: 0.4,
+                                            ),
                                           ),
                                         ),
                                         child: Center(
                                           child: Text(
                                             'Missing tile $tileNumber.jpg',
                                             textAlign: TextAlign.center,
-                                            style: const TextStyle(color: Colors.red),
+                                            style: const TextStyle(
+                                              color: Colors.red,
+                                            ),
                                           ),
                                         ),
                                       );
@@ -176,25 +186,94 @@ class _HomeScreenState extends State<HomeScreen> {
                                 left:
                                     (building.mapX.clamp(0.08, 0.92) *
                                         _mapWidth) -
-                                    52,
+                                    28,
                                 top:
                                     (building.mapY.clamp(0.08, 0.92) *
                                         _mapHeight) -
-                                    22,
-                                width: 104,
-                                height: 48,
+                                    58,
+                                width: 135,
+                                height: 135,
                                 child: Material(
-                                  color: Colors.black,
+                                  color: Colors.transparent,
                                   child: InkWell(
-                                    borderRadius: BorderRadius.circular(12),
                                     onTap: () => _selectBuilding(building),
-                                    child: Tooltip(
-                                      message: building.name,
-                                      child: const SizedBox.expand(),
+                                    child: Stack(
+                                      alignment: Alignment.topCenter,
+                                      children: [
+                                        // Location Pin
+                                        const Icon(
+                                          Icons.location_on,
+                                          size: 135,
+                                          color: Colors.white,
+                                          shadows: [
+                                            Shadow(
+                                              color: Colors.black,
+                                              blurRadius: 8,
+                                              offset: Offset(0, 2),
+                                            ),
+                                          ],
+                                        ),
+
+                                        // Circular Building Image
+                                        Positioned(
+                                          top: 5,
+                                          child: Container(
+                                            width: 90,
+                                            height: 90,
+                                            decoration: BoxDecoration(
+                                              shape: BoxShape.circle,
+                                              border: Border.all(
+                                                color: Colors.white,
+                                                width: 5,
+                                              ),
+                                            ),
+                                            child: ClipOval(
+                                              child: Image.asset(
+                                                'assets/lpu_campus_map.png',
+                                                fit: BoxFit.cover,
+                                                errorBuilder:
+                                                    (
+                                                      context,
+                                                      error,
+                                                      stackTrace,
+                                                    ) => const Icon(
+                                                      Icons.apartment,
+                                                      size: 50,
+                                                    ),
+                                              ),
+                                            ),
+                                          ),
+                                        ),
+                                      ],
                                     ),
                                   ),
                                 ),
                               ),
+
+                            // for (final building in buildings)
+                            // Positioned(
+                            //   left:
+                            //       (building.mapX.clamp(0.08, 0.92) *
+                            //           _mapWidth) -
+                            //       52,
+                            //   top:
+                            //       (building.mapY.clamp(0.08, 0.92) *
+                            //           _mapHeight) -
+                            //       22,
+                            //   width: 104,
+                            //   height: 48,
+                            //   child: Material(
+                            //     color: Colors.black,
+                            //     child: InkWell(
+                            //       borderRadius: BorderRadius.circular(12),
+                            //       onTap: () => _selectBuilding(building),
+                            //       child: Tooltip(
+                            //         message: building.name,
+                            //         child: const SizedBox.expand(),
+                            //       ),
+                            //     ),
+                            //   ),
+                            // ),
                           ],
                         ),
                       ),
