@@ -5,142 +5,2107 @@
   "accentColor": "#2563EB",
   "buildings": [
     {
-      "id": "sample-block-a",
-      "name": "Academic Block A",
-      "blockNumber": "A-01",
-      "description": "Demo building record. Replace with verified campus information.",
+      "id": "building-34",
+      "name": "Building 34",
+      "blockNumber": "34",
+      "description": "It is academic building of LPU. It has classrooms, computer labs, ECE labs, lecture halls, dining room, seating for scholars, drinking water and washroom.",
       "category": "Academic",
-      "mapX": 0.22,
-      "mapY": 0.3,
+      "pic": "https://imgs.search.brave.com/iXmCQ0ccqXQxArBF2c5r6wSyWF6UDK6VdkBGsOe6ePU/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9saDUu/Z29vZ2xldXNlcmNv/bnRlbnQuY29tL3Av/QUYxUWlwTVllWllK/Q0d3cDE5MWhydnh2/SDdBdFNrRTlKSWpt/c3pLV2FoeGw9dzMw/MC1oMzAwLWstbm8t/cA",
+      "mapX": 0.479910,
+      "mapY": 0.352761,
       "facilities": [
         "Classrooms",
-        "Faculty offices"
+        "Faculty offices",
+        "Dining room",
+        "Seating for scholars"
       ],
       "floors": [
         {
-          "id": "ground",
-          "name": "Ground Floor",
+          "id": "b34-floor-1",
+          "name": "1st Floor",
           "rooms": [
             {
-              "id": "a-g-001",
-              "number": "G-001",
-              "name": "Department Office",
-              "purpose": "Department enquiries",
-              "contact": "",
-              "hours": "",
-              "verified": false
-            },
-            {
-              "id": "a-g-002",
-              "number": "G-002",
-              "name": "Classroom",
+              "id": "b34-1-101",
+              "number": "101",
+              "name": "Class Room",
               "purpose": "Teaching and lectures",
               "contact": "",
               "hours": "",
-              "verified": false
+              "verified": true
+            },
+            {
+              "id": "b34-1-101-a",
+              "number": "101-A",
+              "name": "Class Room",
+              "purpose": "Teaching and lectures",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b34-1-102",
+              "number": "102",
+              "name": "Class Room",
+              "purpose": "Teaching and lectures",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b34-1-103",
+              "number": "103",
+              "name": "Class Room",
+              "purpose": "Teaching and lectures",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b34-1-104",
+              "number": "104",
+              "name": "Class Room",
+              "purpose": "Teaching and lectures",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b34-1-105",
+              "number": "105",
+              "name": "Class Room",
+              "purpose": "Teaching and lectures",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b34-1-106",
+              "number": "106",
+              "name": "Dining Room",
+              "purpose": "Dining",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b34-1-107",
+              "number": "107",
+              "name": "Class Room",
+              "purpose": "Teaching and lectures",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b34-1-108",
+              "number": "108",
+              "name": "Class Room",
+              "purpose": "Teaching and lectures",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b34-1-109",
+              "number": "109",
+              "name": "Class Room",
+              "purpose": "Teaching and lectures",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b34-1-110",
+              "number": "110",
+              "name": "Class Room",
+              "purpose": "Teaching and lectures",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b34-1-111",
+              "number": "111",
+              "name": "Lecture Hall",
+              "purpose": "Lectures and presentations",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b34-1-112",
+              "number": "112",
+              "name": "Store Room",
+              "purpose": "Storage",
+              "contact": "",
+              "hours": "",
+              "verified": true
             }
           ]
         },
         {
-          "id": "first",
-          "name": "First Floor",
+          "id": "b34-floor-2",
+          "name": "2nd Floor",
           "rooms": [
             {
-              "id": "a-1-101",
-              "number": "101",
+              "id": "b34-2-201",
+              "number": "201",
+              "name": "Meeting Room",
+              "purpose": "Meetings",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b34-2-201-a",
+              "number": "201-A",
+              "name": "Waiting Area (Office of HOS)",
+              "purpose": "Waiting area for the Office of HOS",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b34-2-201-b",
+              "number": "201-B",
+              "name": "Office Dean",
+              "purpose": "Dean's office",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b34-2-201-c",
+              "number": "201-C",
+              "name": "Office PA",
+              "purpose": "Personal Assistant's office",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b34-2-202",
+              "number": "202",
+              "name": "Faculty Room",
+              "purpose": "Faculty workspace",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b34-2-203",
+              "number": "203",
+              "name": "Faculty Room",
+              "purpose": "Faculty workspace",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b34-2-204",
+              "number": "204",
+              "name": "Faculty Room",
+              "purpose": "Faculty workspace",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b34-2-205",
+              "number": "205",
+              "name": "Faculty Room",
+              "purpose": "Faculty workspace",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b34-2-206",
+              "number": "206",
+              "name": "Office COS",
+              "purpose": "COS office",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b34-2-207",
+              "number": "207",
+              "name": "Faculty Room",
+              "purpose": "Faculty workspace",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b34-2-208",
+              "number": "208",
+              "name": "Admin Office",
+              "purpose": "Administrative work",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b34-2-209",
+              "number": "209",
+              "name": "Faculty Room",
+              "purpose": "Faculty workspace",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b34-2-211",
+              "number": "211",
+              "name": "Cultural Activity",
+              "purpose": "Cultural activities",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b34-2-213",
+              "number": "213",
+              "name": "Lecture Hall",
+              "purpose": "Lectures and presentations",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b34-2-facilities-1",
+              "number": "Facilities-1",
+              "name": "Washrooms",
+              "purpose": "Restroom facilities",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b34-2-facilities-2",
+              "number": "Facilities-2",
+              "name": "Drinking Water",
+              "purpose": "Drinking water facility",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b34-2-facilities-3",
+              "number": "Facilities-3",
+              "name": "Specially Abled Washroom",
+              "purpose": "Accessible washroom",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "id": "b34-floor-3",
+          "name": "3rd Floor",
+          "rooms": [
+            {
+              "id": "b34-3-301",
+              "number": "301",
               "name": "Computer Lab",
-              "purpose": "Practical sessions",
+              "purpose": "Computer practical sessions",
               "contact": "",
               "hours": "",
-              "verified": false
+              "verified": true
+            },
+            {
+              "id": "b34-3-301-a",
+              "number": "301-A",
+              "name": "Computer Lab",
+              "purpose": "Computer practical sessions",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b34-3-302",
+              "number": "302",
+              "name": "Computer Lab",
+              "purpose": "Computer practical sessions",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b34-3-302-a",
+              "number": "302-A",
+              "name": "Computer Lab",
+              "purpose": "Computer practical sessions",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b34-3-303",
+              "number": "303",
+              "name": "Computer Lab",
+              "purpose": "Computer practical sessions",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b34-3-304",
+              "number": "304",
+              "name": "Computer Lab",
+              "purpose": "Computer practical sessions",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b34-3-305",
+              "number": "305",
+              "name": "Computer Lab",
+              "purpose": "Computer practical sessions",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b34-3-306",
+              "number": "306",
+              "name": "Computer Lab",
+              "purpose": "Computer practical sessions",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b34-3-307",
+              "number": "307",
+              "name": "Computer Lab",
+              "purpose": "Computer practical sessions",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b34-3-308",
+              "number": "308",
+              "name": "Computer Lab",
+              "purpose": "Computer practical sessions",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b34-3-309",
+              "number": "309",
+              "name": "Class Room",
+              "purpose": "Teaching and lectures",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b34-3-310",
+              "number": "310",
+              "name": "Computer Lab",
+              "purpose": "Computer practical sessions",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b34-3-311",
+              "number": "311",
+              "name": "IT Support",
+              "purpose": "IT assistance",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b34-3-312",
+              "number": "312",
+              "name": "UPS Room",
+              "purpose": "Power backup equipment",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "id": "b34-floor-4",
+          "name": "4th Floor",
+          "rooms": [
+            {
+              "id": "b34-4-401",
+              "number": "401",
+              "name": "Computer Lab",
+              "purpose": "Computer practical sessions",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b34-4-401-a",
+              "number": "401-A",
+              "name": "Computer Lab",
+              "purpose": "Computer practical sessions",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b34-4-402",
+              "number": "402",
+              "name": "Class Room",
+              "purpose": "Teaching and lectures",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b34-4-402-a",
+              "number": "402-A",
+              "name": "Class Room",
+              "purpose": "Teaching and lectures",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b34-4-403",
+              "number": "403",
+              "name": "ECE Lab",
+              "purpose": "Electronics and Communication Engineering practical sessions",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b34-4-404",
+              "number": "404",
+              "name": "ECE Lab",
+              "purpose": "Electronics and Communication Engineering practical sessions",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b34-4-404-x",
+              "number": "404-X",
+              "name": "Class Room",
+              "purpose": "Teaching and lectures",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b34-4-405",
+              "number": "405",
+              "name": "ECE Lab",
+              "purpose": "Electronics and Communication Engineering practical sessions",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b34-4-406-x",
+              "number": "406-X",
+              "name": "Class Room",
+              "purpose": "Teaching and lectures",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b34-4-407",
+              "number": "407",
+              "name": "Class Room",
+              "purpose": "Teaching and lectures",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b34-4-408",
+              "number": "408",
+              "name": "Class Room",
+              "purpose": "Teaching and lectures",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b34-4-409",
+              "number": "409",
+              "name": "Class Room",
+              "purpose": "Teaching and lectures",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b34-4-411",
+              "number": "411",
+              "name": "Girls Common Room",
+              "purpose": "Common room for female students",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b34-4-413",
+              "number": "413",
+              "name": "Lecture Hall",
+              "purpose": "Lectures and presentations",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b34-4-facilities-1",
+              "number": "Facilities-1",
+              "name": "Washrooms",
+              "purpose": "Restroom facilities",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b34-4-facilities-2",
+              "number": "Facilities-2",
+              "name": "Drinking Water",
+              "purpose": "Drinking water facility",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "id": "b34-floor-5",
+          "name": "5th Floor",
+          "rooms": [
+            {
+              "id": "b34-5-501",
+              "number": "501",
+              "name": "Class Room",
+              "purpose": "Teaching and lectures",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b34-5-501-a",
+              "number": "501-A",
+              "name": "Class Room",
+              "purpose": "Teaching and lectures",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b34-5-502",
+              "number": "502",
+              "name": "Class Room",
+              "purpose": "Teaching and lectures",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b34-5-502-a",
+              "number": "502-A",
+              "name": "Class Room",
+              "purpose": "Teaching and lectures",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b34-5-503",
+              "number": "503",
+              "name": "Class Room",
+              "purpose": "Teaching and lectures",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b34-5-504",
+              "number": "504",
+              "name": "Class Room",
+              "purpose": "Teaching and lectures",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b34-5-504-x",
+              "number": "504-X",
+              "name": "Class Room",
+              "purpose": "Teaching and lectures",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b34-5-505",
+              "number": "505",
+              "name": "Class Room",
+              "purpose": "Teaching and lectures",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b34-5-506",
+              "number": "506",
+              "name": "Class Room",
+              "purpose": "Teaching and lectures",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b34-5-506-x",
+              "number": "506-X",
+              "name": "Class Room",
+              "purpose": "Teaching and lectures",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b34-5-507",
+              "number": "507",
+              "name": "Class Room",
+              "purpose": "Teaching and lectures",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b34-5-508",
+              "number": "508",
+              "name": "Class Room",
+              "purpose": "Teaching and lectures",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b34-5-509",
+              "number": "509",
+              "name": "Class Room",
+              "purpose": "Teaching and lectures",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b34-5-510",
+              "number": "510",
+              "name": "Class Room",
+              "purpose": "Teaching and lectures",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b34-5-511",
+              "number": "511",
+              "name": "Seating For Scholars",
+              "purpose": "Seating area for scholars",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "id": "b34-floor-6",
+          "name": "6th Floor",
+          "rooms": [
+            {
+              "id": "b34-6-601",
+              "number": "601",
+              "name": "Class Room",
+              "purpose": "Teaching and lectures",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b34-6-601-a",
+              "number": "601-A",
+              "name": "Class Room",
+              "purpose": "Teaching and lectures",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b34-6-602",
+              "number": "602",
+              "name": "Class Room",
+              "purpose": "Teaching and lectures",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b34-6-602-a",
+              "number": "602-A",
+              "name": "Class Room",
+              "purpose": "Teaching and lectures",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b34-6-603",
+              "number": "603",
+              "name": "Class Room",
+              "purpose": "Teaching and lectures",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b34-6-604",
+              "number": "604",
+              "name": "Class Room",
+              "purpose": "Teaching and lectures",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b34-6-605",
+              "number": "605",
+              "name": "Class Room",
+              "purpose": "Teaching and lectures",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b34-6-606",
+              "number": "606",
+              "name": "Class Room",
+              "purpose": "Teaching and lectures",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b34-6-607",
+              "number": "607",
+              "name": "Class Room",
+              "purpose": "Teaching and lectures",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b34-6-608",
+              "number": "608",
+              "name": "Class Room",
+              "purpose": "Teaching and lectures",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b34-6-609",
+              "number": "609",
+              "name": "Class Room",
+              "purpose": "Teaching and lectures",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b34-6-611",
+              "number": "611",
+              "name": "Seating For Scholars",
+              "purpose": "Seating area for scholars",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b34-6-facilities-1",
+              "number": "Facilities-1",
+              "name": "Washrooms",
+              "purpose": "Restroom facilities",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b34-6-facilities-2",
+              "number": "Facilities-2",
+              "name": "Drinking Water",
+              "purpose": "Drinking water facility",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "id": "b34-floor-7",
+          "name": "7th Floor",
+          "rooms": [
+            {
+              "id": "b34-7-701",
+              "number": "701",
+              "name": "Class Room",
+              "purpose": "Teaching and lectures",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b34-7-701-a",
+              "number": "701-A",
+              "name": "Class Room",
+              "purpose": "Teaching and lectures",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b34-7-702",
+              "number": "702",
+              "name": "Class Room",
+              "purpose": "Teaching and lectures",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b34-7-702-a",
+              "number": "702-A",
+              "name": "Class Room",
+              "purpose": "Teaching and lectures",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b34-7-703",
+              "number": "703",
+              "name": "Class Room",
+              "purpose": "Teaching and lectures",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b34-7-704",
+              "number": "704",
+              "name": "Class Room",
+              "purpose": "Teaching and lectures",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b34-7-705",
+              "number": "705",
+              "name": "Class Room",
+              "purpose": "Teaching and lectures",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b34-7-706",
+              "number": "706",
+              "name": "Class Room",
+              "purpose": "Teaching and lectures",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b34-7-707",
+              "number": "707",
+              "name": "Class Room",
+              "purpose": "Teaching and lectures",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b34-7-708",
+              "number": "708",
+              "name": "Class Room",
+              "purpose": "Teaching and lectures",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b34-7-709",
+              "number": "709",
+              "name": "Class Room",
+              "purpose": "Teaching and lectures",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b34-7-710",
+              "number": "710",
+              "name": "Class Room",
+              "purpose": "Teaching and lectures",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "id": "b34-floor-8",
+          "name": "8th Floor",
+          "rooms": [
+            {
+              "id": "b34-8-801",
+              "number": "801",
+              "name": "Class Room",
+              "purpose": "Teaching and lectures",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b34-8-801-a",
+              "number": "801-A",
+              "name": "Class Room",
+              "purpose": "Teaching and lectures",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b34-8-802",
+              "number": "802",
+              "name": "Class Room",
+              "purpose": "Teaching and lectures",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b34-8-802-a",
+              "number": "802-A",
+              "name": "Class Room",
+              "purpose": "Teaching and lectures",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b34-8-803",
+              "number": "803",
+              "name": "Class Room",
+              "purpose": "Teaching and lectures",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b34-8-804",
+              "number": "804",
+              "name": "Class Room",
+              "purpose": "Teaching and lectures",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b34-8-805",
+              "number": "805",
+              "name": "Class Room",
+              "purpose": "Teaching and lectures",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b34-8-806",
+              "number": "806",
+              "name": "Class Room",
+              "purpose": "Teaching and lectures",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b34-8-807",
+              "number": "807",
+              "name": "Class Room",
+              "purpose": "Teaching and lectures",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b34-8-808",
+              "number": "808",
+              "name": "Class Room",
+              "purpose": "Teaching and lectures",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b34-8-809",
+              "number": "809",
+              "name": "Class Room",
+              "purpose": "Teaching and lectures",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b34-8-facilities-1",
+              "number": "Facilities-1",
+              "name": "Washrooms",
+              "purpose": "Restroom facilities",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b34-8-facilities-2",
+              "number": "Facilities-2",
+              "name": "Drinking Water",
+              "purpose": "Drinking water facility",
+              "contact": "",
+              "hours": "",
+              "verified": true
             }
           ]
         }
       ]
     },
     {
-      "id": "sample-library",
-      "name": "Library",
-      "blockNumber": "LIB-01",
-      "description": "Demo library record. Confirm exact location and details.",
-      "category": "Library",
-      "mapX": 0.52,
-      "mapY": 0.23,
+      "id": "building-14",
+      "name": "Building 14",
+      "blockNumber": "14",
+      "description": "The supplied directory board shows the first floor only; temporary map coordinates are used.",
+      "category": "Academic",
+      "pic": "https://imgs.search.brave.com/yNMPqmcZEm4mGEnpmZKBWwoWFabVSCwCvofu-MheFG4/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pbWFn/ZS1zdGF0aWMuY29s/bGVnZWR1bmlhLmNv/bS9wdWJsaWMvY29s/bGVnZV9kYXRhL2lt/YWdlcy9jYW1wdXNp/bWFnZS8xNjQ1NTI5/NDMycG9seXRlY2hu/aWMlMjBCbG9jay4u/anBn",
+      "mapX": 0.295257,
+      "mapY": 0.642034,
       "facilities": [
-        "Reading area",
-        "Study spaces"
+        "Classrooms",
+        "Research scholar room",
+        "Computer lab",
+        "Stationery shop"
       ],
       "floors": [
         {
-          "id": "library-ground",
-          "name": "Ground Floor",
+          "id": "b14-floor-1",
+          "name": "1st Floor",
           "rooms": [
             {
-              "id": "lib-help",
-              "number": "L-001",
-              "name": "Help Desk",
-              "purpose": "Library assistance",
+              "id": "b14-1-101",
+              "number": "101",
+              "name": "Class Room",
+              "purpose": "Teaching and lectures",
               "contact": "",
               "hours": "",
-              "verified": false
+              "verified": true
+            },
+            {
+              "id": "b14-1-101-l",
+              "number": "101-L",
+              "name": "Seminar Hall",
+              "purpose": "Seminars and presentations",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b14-1-102",
+              "number": "102",
+              "name": "Class Room",
+              "purpose": "Teaching and lectures",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "verified": true
+            },
+            {
+              "id": "b14-1-104",
+              "number": "104",
+              "name": "Class Room",
+              "purpose": "Teaching and lectures",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b14-1-105",
+              "number": "105",
+              "name": "Library",
+              "purpose": "Reading and study",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b14-1-105-a",
+              "number": "105-A",
+              "name": "Research Scholar Room",
+              "purpose": "Research scholar workspace",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b14-1-106",
+              "number": "106",
+              "name": "Computer Lab",
+              "purpose": "Computer practical sessions",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b14-1-107",
+              "number": "107",
+              "name": "Class Room",
+              "purpose": "Teaching and lectures",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b14-1-108",
+              "number": "108",
+              "name": "Class Room",
+              "purpose": "Teaching and lectures",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b14-1-109",
+              "number": "109",
+              "name": "Class Room",
+              "purpose": "Teaching and lectures",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b14-1-110",
+              "number": "110",
+              "name": "Class Room",
+              "purpose": "Teaching and lectures",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b14-1-111",
+              "number": "111",
+              "name": "Class Room",
+              "purpose": "Teaching and lectures",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b14-1-unassigned",
+              "number": "—",
+              "name": "Stationery Shop",
+              "purpose": "Stationery and academic supplies",
+              "contact": "",
+              "hours": "",
+              "verified": true
             }
           ]
         }
       ]
     },
     {
-      "id": "sample-admin",
-      "name": "Administration Office",
-      "blockNumber": "ADM-01",
-      "description": "Demo record for administration. Replace with verified details.",
-      "category": "Administration",
-      "mapX": 0.73,
-      "mapY": 0.43,
-      "facilities": [
-        "General enquiries"
-      ],
-      "floors": [
-        {
-          "id": "admin-ground",
-          "name": "Ground Floor",
-          "rooms": [
-            {
-              "id": "admin-help",
-              "number": "A-100",
-              "name": "Enquiry Desk",
-              "purpose": "General campus enquiries",
-              "contact": "",
-              "hours": "",
-              "verified": false
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "sample-student-services",
-      "name": "Student Services",
-      "blockNumber": "SS-01",
-      "description": "Demo record for student services. Confirm actual location.",
+      "id": "building-13",
+      "name": "Student Welfare Wing",
+      "blockNumber": "13",
+      "description": "Student Welfare Wing, student organisations, clubs, cultural activities, administration and entrepreneurship/startup support. Floor and room details transcribed from the on-site directory boards. Temporary map coordinates are used.",
       "category": "Student Services",
-      "mapX": 0.38,
-      "mapY": 0.57,
+      "pic": "https://imgs.search.brave.com/CCjS-YKpCvAr85TgFUH1gAFu17iO6nXpvxsiEkPv3ZE/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93d3cu/Y29sbGVnZWJhdGNo/LmNvbS9zdGF0aWMv/Y2xnLWdhbGxlcnkv/bHB1LWphbGFuZGhh/ci0zNjA1NjUud2Vi/cA",
+      "mapX": 0.305424,
+      "mapY": 0.6223448,
       "facilities": [
-        "Student support"
+        "Administrative Office",
+        "Server Room",
+        "Startup Support and Incubation",
+        "Clubs"
       ],
       "floors": [
         {
-          "id": "ss-ground",
-          "name": "Ground Floor",
+          "id": "b13-floor-1",
+          "name": "1st Floor",
           "rooms": [
             {
-              "id": "ss-lost-found",
-              "number": "S-001",
-              "name": "Lost & Found Desk",
-              "purpose": "Report or enquire about lost items",
+              "id": "b13-1-101",
+              "number": "101",
+              "name": "Entrepreneurship Resource Centre",
+              "purpose": "Entrepreneurship resources and student startup support.",
               "contact": "",
               "hours": "",
-              "verified": false
+              "verified": true
+            },
+            {
+              "id": "b13-1-102",
+              "number": "102",
+              "name": "NCC Office",
+              "purpose": "National Cadet Corps office.",
+              "contact": "Dr. Kamaljeet Singh — 82838-40803",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b13-1-103",
+              "number": "103",
+              "name": "Fencing Club",
+              "purpose": "Fencing club activities and practice.",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b13-1-104",
+              "number": "104",
+              "name": "Class Room",
+              "purpose": "Teaching and lectures.",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b13-1-105",
+              "number": "105",
+              "name": "Class Room",
+              "purpose": "Teaching and lectures.",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b13-1-106",
+              "number": "106",
+              "name": "Cultural Resource Room",
+              "purpose": "Cultural resources and activities.",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b13-1-107",
+              "number": "107",
+              "name": "Weight Lifting Club",
+              "purpose": "Weight lifting club activities.",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b13-1-108",
+              "number": "108",
+              "name": "Class Room",
+              "purpose": "Teaching and lectures.",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b13-1-109",
+              "number": "109",
+              "name": "Class Room",
+              "purpose": "Teaching and lectures.",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b13-1-110",
+              "number": "110",
+              "name": "Student Business Centre",
+              "purpose": "Student business-related services.",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b13-1-111",
+              "number": "111",
+              "name": "Electric Meter Room",
+              "purpose": "Electrical utility room.",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "id": "b13-floor-2",
+          "name": "2nd Floor",
+          "rooms": [
+            {
+              "id": "b13-2-201",
+              "number": "201",
+              "name": "Administrative Office",
+              "purpose": "Administrative services.",
+              "contact": "Office Management Cell: Mr. Narsingh Gupta — 95010-05217",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b13-2-202",
+              "number": "202",
+              "name": "Office of Head, Student Welfare Wing",
+              "purpose": "Head office of the Student Welfare Wing.",
+              "contact": "Dr. Sorabh Lakhanpal — 99150-20450; sorabh.lakhanpal@lpu.co.in",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b13-2-203",
+              "number": "203",
+              "name": "Conference Hall",
+              "purpose": "Meetings and conferences.",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b13-2-204",
+              "number": "204",
+              "name": "Office Management Cell, Student Welfare Wing",
+              "purpose": "Office management and administrative support.",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b13-2-205",
+              "number": "205",
+              "name": "NSS Office",
+              "purpose": "National Service Scheme office.",
+              "contact": "Dr. Varun Joshi — 94649-95862",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b13-2-206",
+              "number": "206",
+              "name": "Office of Department of Youth Capital",
+              "purpose": "Youth Capital department office.",
+              "contact": "Ms. Krishma Monga — 88720-47781",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b13-2-207",
+              "number": "207",
+              "name": "NSS Library",
+              "purpose": "Library for NSS activities.",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b13-2-208",
+              "number": "208",
+              "name": "NSS – Joy of Giving Project Room",
+              "purpose": "NSS Joy of Giving project activities.",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b13-2-209",
+              "number": "209",
+              "name": "Office of Student Organization",
+              "purpose": "Student organization administration.",
+              "contact": "Dr. Nitin Bhardwaj — 99888-58588",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b13-2-210",
+              "number": "210",
+              "name": "Campus Development Centre",
+              "purpose": "Campus development services.",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b13-2-211",
+              "number": "211",
+              "name": "Staff Room (Division of Arts & Culture)",
+              "purpose": "Staff room for Arts and Culture.",
+              "contact": "Mr. Balpreet Singh — 98880-90049; Mr. Tarun Kumar — 82838-51668; Mr. Satish Taheem — 98767-40060; Col. Rajinder Gupta — 80030-91779",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b13-2-212",
+              "number": "212",
+              "name": "Staff Room (Student Welfare Planning Cell)",
+              "purpose": "Student Welfare Planning Cell.",
+              "contact": "Mr. Rohit Chauhan — 86269-90091",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b13-2-213",
+              "number": "213",
+              "name": "Server Room",
+              "purpose": "IT server and network equipment room.",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "id": "b13-floor-3",
+          "name": "3rd Floor",
+          "rooms": [
+            {
+              "id": "b13-3-302",
+              "number": "302",
+              "name": "Computer Centre / SPIRIT Project Room",
+              "purpose": "Computer Centre; the door signage also identifies the SPIRIT Project Room.",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b13-3-311",
+              "number": "311",
+              "name": "Class Room",
+              "purpose": "Teaching and lectures.",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b13-3-312",
+              "number": "312",
+              "name": "Division of Innovation and Entrepreneurship / Department of Entrepreneurship & Startups",
+              "purpose": "Startup support and incubation: mentor guidance, funding access, workspace, ideation-to-launch support, legal help, prototype building, pitch decks, growth strategies, bootcamps, innovation sprints, founder talks, investor workshops, MVP building and lean experiments. Information on startup academic support and grant schemes is available here. Startup support: Dedicated incubation with mentors, funding access and workspace; Step-by-step support from ideation to validation to launch; Legal help, prototype building, pitch decks and growth strategies; Startup bootcamps, innovation sprints and founder talks; Workshops with VCs, angel investors and startup mentors; Guidance to pitch, build MVPs and run lean experiments; Academic flexibility for DPIIT-recognised startups; Relaxations for startups above TRL 6; Recognition for commercialised startups; Scholarships and academic perks for entrepreneurial achievements. Grant schemes listed on the supplied board: Startup India Seed Fund Scheme (SISFS); Biotechnology Ignition Grant (BIG); BIRAC NIDHI-PRAYAS – DST IDEX (Innovations for Defence Excellence); MeitY TIDE 2.0 Scheme; Technology Development Board (TDB) – DST; DBT-BIRAC Product Development Assistance; DST – Technology Incubation and Development of Entrepreneurs (TIDE); AIC (Atal Incubation Centres); Grants – AIM SPARSH (Social Alpha and BIRAC); SIDBI Fund of Funds (equity support to VCs investing in startups); UNNATI Grant Scheme – ISRO (for space startups).",
+              "contact": "Mr. Parth Sharma — 99881-56756; Dr. Sorabh Lakhanpal — 99150-20450",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b13-3-313",
+              "number": "313",
+              "name": "Student Entertainment and Event Management",
+              "purpose": "Student entertainment and event management office.",
+              "contact": "Mr. Sushant Taheem — 97790-00636",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b13-3-316",
+              "number": "316",
+              "name": "Head, Division of Innovation and Entrepreneurship",
+              "purpose": "Head office for the Division of Innovation and Entrepreneurship.",
+              "contact": "Dr. Sorabh Lakhanpal — 99150-20450",
+              "hours": "",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "id": "b13-floor-4",
+          "name": "4th Floor",
+          "rooms": [
+            {
+              "id": "b13-4-401",
+              "number": "401",
+              "name": "Book Discussion Club (Literary Society)",
+              "purpose": "Book discussion and literary activities.",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b13-4-402",
+              "number": "402",
+              "name": "Classical & Regional Dance Club",
+              "purpose": "Classical and regional dance activities.",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b13-4-403",
+              "number": "403",
+              "name": "Yoga & Meditation Room",
+              "purpose": "Yoga and meditation.",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b13-4-404",
+              "number": "404",
+              "name": "Mimicry & Stand-up Comedy Club",
+              "purpose": "Mimicry and stand-up comedy activities.",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b13-4-405",
+              "number": "405",
+              "name": "Acting Club (Theatre Society)",
+              "purpose": "Acting and theatre activities.",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b13-4-406",
+              "number": "406",
+              "name": "Mime Club (Theatre Society)",
+              "purpose": "Mime and theatre activities.",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b13-4-407",
+              "number": "407",
+              "name": "Guitar Club (Music Society)",
+              "purpose": "Guitar and music practice.",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b13-4-408",
+              "number": "408",
+              "name": "Tabla Club (Music Society)",
+              "purpose": "Tabla and music practice.",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b13-4-409",
+              "number": "409",
+              "name": "Quiz, Debate & Poetry Club (Literary Society)",
+              "purpose": "Quiz, debate and poetry activities.",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b13-4-410",
+              "number": "410",
+              "name": "Skit Club (Theatre Society)",
+              "purpose": "Skit and theatre activities.",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b13-4-411",
+              "number": "411",
+              "name": "Western Dance Club (Dance Society)",
+              "purpose": "Western dance activities.",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "id": "b13-floor-5",
+          "name": "5th Floor",
+          "rooms": [
+            {
+              "id": "b13-5-501",
+              "number": "501",
+              "name": "Rangoli Club (Fine Arts Society)",
+              "purpose": "Rangoli and fine arts activities.",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b13-5-502",
+              "number": "502",
+              "name": "Classical, Regional & Tribal Dance Club",
+              "purpose": "Classical, regional and tribal dance activities.",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b13-5-503",
+              "number": "503",
+              "name": "Folk Arts Club (Fine Arts Society)",
+              "purpose": "Folk arts activities.",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b13-5-504",
+              "number": "504",
+              "name": "Punjabi Folk Dance Club (Dance Society)",
+              "purpose": "Punjabi folk dance activities.",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b13-5-505",
+              "number": "505",
+              "name": "Jam Room (Music Society)",
+              "purpose": "Music jamming and practice.",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b13-5-506",
+              "number": "506",
+              "name": "Painting, Poster Making, Cartooning Club",
+              "purpose": "Painting, poster making and cartooning activities.",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b13-5-507",
+              "number": "507",
+              "name": "Table Tennis Room",
+              "purpose": "Table tennis.",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b13-5-508",
+              "number": "508",
+              "name": "Sculpturing, Installation & Mehandi Club",
+              "purpose": "Sculpture, installation art and mehndi activities.",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b13-5-509",
+              "number": "509",
+              "name": "Western Singing Club (Music Society)",
+              "purpose": "Western singing activities.",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b13-5-510",
+              "number": "510",
+              "name": "Light Vocal Club (Music Society)",
+              "purpose": "Light vocal music practice.",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b13-5-511",
+              "number": "511",
+              "name": "Classical Vocal Club (Music Society)",
+              "purpose": "Classical vocal music practice.",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b13-5-512",
+              "number": "512",
+              "name": "Punjabi Folk Dance Club (Dance Society)",
+              "purpose": "Punjabi folk dance activities.",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "building-15",
+      "name": "UniMall",
+      "blockNumber": "15",
+      "description": "Uni Center with student retail, food, banking, travel, courier, apparel, classroom and fitness facilities. Floor-wise information transcribed from the on-site directory boards. Room numbers are not displayed on the supplied Uni Center boards. Temporary map coordinates are used.",
+      "category": "Student Services & Commercial",
+      "pic": "https://imgs.search.brave.com/WWmznQpMbQo2Dpo7CiSDX_Y_2Mzr1sG8CPtgpWYPx0g/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9pbWFn/ZS1zdGF0aWMuY29s/bGVnZWR1bmlhLmNv/bS9wdWJsaWMvcmV2/aWV3UGhvdG9zLzEx/Njc0NDAvSU1HLTIw/MjYwMTAyLVdBMDAy/MSgzKS5qcGc",
+      "mapX": 0.337118,
+      "mapY": 0.652128,
+      "facilities": [
+        "Food Courts",
+        "Banks & ATMs",
+        "Gift Shops",
+        "Money Exchanger",
+        "Shops"
+      ],
+      "floors": [
+        {
+          "id": "b15-floor-1",
+          "name": "1st Floor",
+          "rooms": [
+            {
+              "id": "b15-1-departmental-store",
+              "number": "—",
+              "name": "Departmental Store",
+              "purpose": "Retail and daily-use essentials.",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b15-1-food-courts",
+              "number": "—",
+              "name": "Food Courts",
+              "purpose": "Food and dining outlets.",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "id": "b15-floor-2",
+          "name": "2nd Floor",
+          "rooms": [
+            {
+              "id": "b15-2-lovely-sweets",
+              "number": "—",
+              "name": "Lovely Sweets",
+              "purpose": "Sweets and food outlet.",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b15-2-icici-bank",
+              "number": "—",
+              "name": "ICICI Bank",
+              "purpose": "Banking services.",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b15-2-state-bank-of-india",
+              "number": "—",
+              "name": "State Bank of India",
+              "purpose": "Banking services.",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b15-2-mobiles-accessories",
+              "number": "—",
+              "name": "Mobiles & Accessories",
+              "purpose": "Mobile phones and accessories.",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b15-2-sports-apparels",
+              "number": "—",
+              "name": "Sports & Apparels",
+              "purpose": "Sports goods and apparel.",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b15-2-gift-centre",
+              "number": "—",
+              "name": "Gift Centre",
+              "purpose": "Gifts and souvenirs.",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b15-2-atms",
+              "number": "—",
+              "name": "ATMs",
+              "purpose": "ATM banking services.",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b15-2-drinking-water-washrooms",
+              "number": "—",
+              "name": "Drinking Water & Washrooms",
+              "purpose": "Drinking water and restroom facilities.",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "id": "b15-floor-3",
+          "name": "3rd Floor",
+          "rooms": [
+            {
+              "id": "b15-3-salon",
+              "number": "—",
+              "name": "Salon",
+              "purpose": "Salon services.",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b15-3-courier-services",
+              "number": "—",
+              "name": "Courier Services",
+              "purpose": "Courier and parcel services.",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b15-3-laptop-accessories",
+              "number": "—",
+              "name": "Laptop & Accessories",
+              "purpose": "Laptops and computer accessories.",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b15-3-apparels",
+              "number": "—",
+              "name": "Apparels",
+              "purpose": "Clothing and apparel stores.",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b15-3-gift-centre",
+              "number": "—",
+              "name": "Gift Centre",
+              "purpose": "Gifts and souvenirs.",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b15-3-books-stationery-centre",
+              "number": "—",
+              "name": "Books & Stationery Centre",
+              "purpose": "Books and stationery.",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b15-3-common-service-centre",
+              "number": "—",
+              "name": "Common Service Centre",
+              "purpose": "Common student service centre.",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b15-3-money-exchanger",
+              "number": "—",
+              "name": "Money Exchanger",
+              "purpose": "Currency exchange service.",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b15-3-internet-cafe",
+              "number": "—",
+              "name": "Internet Cafe",
+              "purpose": "Internet and computer access.",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "id": "b15-floor-4",
+          "name": "4th Floor",
+          "rooms": [
+            {
+              "id": "b15-4-mobiles-accessories",
+              "number": "—",
+              "name": "Mobiles & Accessories",
+              "purpose": "Mobile phones and accessories.",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b15-4-tour-travel",
+              "number": "—",
+              "name": "Tour & Travel",
+              "purpose": "Travel and tour services.",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b15-4-courier-services",
+              "number": "—",
+              "name": "Courier Services",
+              "purpose": "Courier and parcel services.",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b15-4-apparels",
+              "number": "—",
+              "name": "Apparels",
+              "purpose": "Clothing and apparel stores.",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b15-4-salon",
+              "number": "—",
+              "name": "Salon",
+              "purpose": "Salon services.",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "id": "b15-floor-5",
+          "name": "5th Floor",
+          "rooms": [
+            {
+              "id": "b15-5-food-courts",
+              "number": "—",
+              "name": "Food Courts",
+              "purpose": "Food and dining outlets.",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b15-5-drinking-water",
+              "number": "—",
+              "name": "Drinking Water",
+              "purpose": "Drinking water facility.",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b15-5-washrooms",
+              "number": "—",
+              "name": "Washrooms",
+              "purpose": "Restroom facilities.",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "id": "b15-floor-6",
+          "name": "6th Floor",
+          "rooms": [
+            {
+              "id": "b15-6-food-courts",
+              "number": "—",
+              "name": "Food Courts",
+              "purpose": "Food and dining outlets.",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b15-6-drinking-water",
+              "number": "—",
+              "name": "Drinking Water",
+              "purpose": "Drinking water facility.",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            },
+            {
+              "id": "b15-6-washrooms",
+              "number": "—",
+              "name": "Washrooms",
+              "purpose": "Restroom facilities.",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "id": "b15-floor-7",
+          "name": "7th Floor",
+          "rooms": [
+            {
+              "id": "b15-7-classrooms",
+              "number": "—",
+              "name": "Classrooms",
+              "purpose": "Teaching and lectures.",
+              "contact": "",
+              "hours": "",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "id": "b15-floor-8",
+          "name": "8th Floor",
+          "rooms": [
+            {
+              "id": "b15-8-gymnasium",
+              "number": "—",
+              "name": "Gymnasium",
+              "purpose": "Gym and fitness facilities.",
+              "contact": "",
+              "hours": "",
+              "verified": true
             }
           ]
         }

@@ -7,18 +7,20 @@ class CampusBuilding {
     required this.blockNumber,
     this.description = '',
     this.category = 'General',
+    required this.picLink,
     this.mapX = 0.5,
     this.mapY = 0.5,
     List<String>? facilities,
     List<CampusFloor>? floors,
   }) : facilities = facilities ?? [],
-       floors = floors ?? [CampusFloor(id: 'ground', name: 'Ground Floor')];
+       floors = floors ?? [CampusFloor(id: 'ground', name: 'Ground Floor', picLink: '')];
 
   String id;
   String name;
   String blockNumber;
   String description;
   String category;
+  String picLink;
   double mapX;
   double mapY;
   List<String> facilities;
@@ -30,6 +32,7 @@ class CampusBuilding {
     blockNumber: json['blockNumber']?.toString() ?? '',
     description: json['description']?.toString() ?? '',
     category: json['category']?.toString() ?? 'General',
+    picLink: json['pic']?.toString() ?? '',
     mapX: (json['mapX'] as num?)?.toDouble() ?? 0.5,
     mapY: (json['mapY'] as num?)?.toDouble() ?? 0.5,
     facilities: (json['facilities'] as List? ?? []).map((e) => e.toString()).toList(),
@@ -42,6 +45,7 @@ class CampusBuilding {
     'id': id, 'name': name, 'blockNumber': blockNumber,
     'description': description, 'category': category,
     'mapX': mapX, 'mapY': mapY, 'facilities': facilities,
+    'pic': picLink,
     'floors': floors.map((e) => e.toJson()).toList(),
   };
 }

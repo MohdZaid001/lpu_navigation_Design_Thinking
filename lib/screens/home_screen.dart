@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:lpu_navigator/screens/account_screen.dart';
 import 'package:lpu_navigator/screens/floor_explorer_screen.dart';
+import 'package:lpu_navigator/widgets/image_url.dart';
 
 import '../models/building.dart';
 import '../services/campus_repository.dart';
@@ -135,7 +136,6 @@ class _HomeScreenState extends State<HomeScreen> {
                         height: _mapHeight,
                         child: Stack(
                           children: [
-                            // NUMBERED MAP TILES: 1.jpg, 2.jpg ... 16.jpg
                             for (int row = 0; row < _tileRows; row++)
                               for (
                                 int column = 0;
@@ -228,19 +228,20 @@ class _HomeScreenState extends State<HomeScreen> {
                                               ),
                                             ),
                                             child: ClipOval(
-                                              child: Image.asset(
-                                                'assets/lpu_campus_map.png',
-                                                fit: BoxFit.cover,
-                                                errorBuilder:
-                                                    (
-                                                      context,
-                                                      error,
-                                                      stackTrace,
-                                                    ) => const Icon(
-                                                      Icons.apartment,
-                                                      size: 50,
-                                                    ),
-                                              ),
+                                              child: ImageUrl(imageUrl: building.picLink),
+                                              // child: Image.network(
+                                              //   building.picLink,
+                                              //   fit: BoxFit.cover,
+                                              //   errorBuilder:
+                                              //       (
+                                              //         context,
+                                              //         error,
+                                              //         stackTrace,
+                                              //       ) => const Icon(
+                                              //         Icons.apartment,
+                                              //         size: 50,
+                                              //       ),
+                                              // ),
                                             ),
                                           ),
                                         ),

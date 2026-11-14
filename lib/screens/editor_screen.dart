@@ -114,6 +114,7 @@ class _EditorScreenState extends State<EditorScreen> {
       final building = existing ?? CampusBuilding(
         id: 'building-${DateTime.now().microsecondsSinceEpoch}',
         name: name.text.trim(), blockNumber: block.text.trim(),
+        picLink: '',
       );
       building.name = name.text.trim();
       building.blockNumber = block.text.trim();
@@ -144,7 +145,7 @@ class _EditorScreenState extends State<EditorScreen> {
     ));
     if (ok == true && controller.text.trim().isNotEmpty) {
       await widget.repository.addFloor(building.id, CampusFloor(
-        id: 'floor-${DateTime.now().microsecondsSinceEpoch}', name: controller.text.trim()));
+        id: 'floor-${DateTime.now().microsecondsSinceEpoch}', name: controller.text.trim(), picLink: '',));
     }
     controller.dispose();
   }
