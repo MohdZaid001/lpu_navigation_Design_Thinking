@@ -35,7 +35,7 @@ class _HomeScreenState extends State<HomeScreen> {
   void initState() {
     super.initState();
     widget.repository.addListener(_refresh);
-    _mapController.value = Matrix4.identity()..scale(0.65);
+    _mapController.value = Matrix4.identity()..scale(0.70);
   }
 
   @override
@@ -60,7 +60,7 @@ class _HomeScreenState extends State<HomeScreen> {
   }
 
   void _resetMap() {
-    _mapController.value = Matrix4.identity()..scale(0.65);
+    _mapController.value = Matrix4.identity()..scale(0.70);
   }
 
   void _openSearch() {

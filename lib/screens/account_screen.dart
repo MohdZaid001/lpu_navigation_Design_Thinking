@@ -1,7 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:lpu_navigator/services/campus_repository.dart';
 import 'package:url_launcher/url_launcher.dart';
-import 'package:webview_flutter/webview_flutter.dart';
 
 class AccountScreen extends StatelessWidget {
   const AccountScreen({super.key, required this.repository});
