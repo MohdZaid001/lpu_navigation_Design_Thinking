@@ -57,23 +57,6 @@ class AccountScreen extends StatelessWidget {
 
           const SizedBox(height: 24),
 
-          const _Heading('Campus'),
-
-          _AccountTile(
-            icon: Icons.edit_location_alt_outlined,
-            title: 'Campus Editor',
-            onTap: () {
-              Navigator.push(
-                context,
-                MaterialPageRoute(
-                  builder: (_) => EditorScreen(repository: repository),
-                ),
-              );
-            },
-          ),
-
-          const SizedBox(height: 24),
-
           const _Heading('About'),
 
           _AccountTile(
