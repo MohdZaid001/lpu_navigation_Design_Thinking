@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
-import 'package:lpu_navigator/screens/editor_screen.dart';
 import 'package:lpu_navigator/services/campus_repository.dart';
+import 'package:url_launcher/url_launcher.dart';
+import 'package:webview_flutter/webview_flutter.dart';
 
 class AccountScreen extends StatelessWidget {
   const AccountScreen({super.key, required this.repository});
@@ -17,25 +18,25 @@ class AccountScreen extends StatelessWidget {
           ListTile(
             contentPadding: EdgeInsets.zero,
             leading: Container(
-                          width: 54,
-                          height: 54,
-                          decoration: BoxDecoration(
-                            color: const Color(0xFFEAF0FF),
-                            borderRadius: BorderRadius.circular(14),
-                            boxShadow: [
-                              BoxShadow(
-                                color: Colors.black.withValues(alpha: 0.08),
-                                blurRadius: 10,
-                                offset: const Offset(0, 3),
-                              ),
-                            ],
-                          ),
-                          child: const Icon(
-                            Icons.explore_rounded,
-                            size: 32,
-                            color: Color(0xFF2563EB),
-                          ),
-                        ),
+              width: 54,
+              height: 54,
+              decoration: BoxDecoration(
+                color: const Color(0xFFEAF0FF),
+                borderRadius: BorderRadius.circular(14),
+                boxShadow: [
+                  BoxShadow(
+                    color: Colors.black.withValues(alpha: 0.08),
+                    blurRadius: 10,
+                    offset: const Offset(0, 3),
+                  ),
+                ],
+              ),
+              child: const Icon(
+                Icons.explore_rounded,
+                size: 32,
+                color: Color(0xFF2563EB),
+              ),
+            ),
             title: const Text('Hey, Explorer!'),
             subtitle: const Text('Find your campus, your way.'),
           ),
@@ -47,12 +48,24 @@ class AccountScreen extends StatelessWidget {
           _AccountTile(
             icon: Icons.feedback_outlined,
             title: 'Send Feedback',
-            onTap: () {},
+            onTap: () async {
+              final url = Uri.parse(
+                'https://docs.google.com/forms/d/e/1FAIpQLSe2vdGNtkyxN1vkdZ8LfvofT_b7fnZdStXbd0EJc9yY4mb3rw/viewform',
+              );
+
+              await launchUrl(url, mode: LaunchMode.externalApplication);
+            },
           ),
           _AccountTile(
             icon: Icons.bug_report_outlined,
             title: 'Report an Issue',
-            onTap: () {},
+            onTap: () async {
+              final url = Uri.parse(
+                'https://docs.google.com/forms/d/e/1FAIpQLSe2vdGNtkyxN1vkdZ8LfvofT_b7fnZdStXbd0EJc9yY4mb3rw/viewform',
+              );
+
+              await launchUrl(url, mode: LaunchMode.externalApplication);
+            },
           ),
 
           const SizedBox(height: 24),
@@ -62,26 +75,12 @@ class AccountScreen extends StatelessWidget {
           _AccountTile(
             icon: Icons.info_outline,
             title: 'About LPU Navigator',
-            onTap: () {
-              showDialog(
-                context: context,
-                builder: (context) => AlertDialog(
-                  title: const Text('LPU Navigator'),
-                  content: const Text(
-                    'This app is design to help students and visitors navigate the campus with ease. '
-                    'Find buildings and explore the campus '
-                    'with LPU Navigator.',
-                  ),
-                  actions: [
-                    TextButton(
-                      onPressed: () {
-                        Navigator.pop(context);
-                      },
-                      child: const Text('OK'),
-                    ),
-                  ],
-                ),
+            onTap: () async {
+              final url = Uri.parse(
+                'https://docs.google.com/forms/d/e/1FAIpQLSe2vdGNtkyxN1vkdZ8LfvofT_b7fnZdStXbd0EJc9yY4mb3rw/viewform',
               );
+
+              await launchUrl(url, mode: LaunchMode.externalApplication);
             },
           ),
 
