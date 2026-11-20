@@ -74,12 +74,26 @@ class AccountScreen extends StatelessWidget {
           _AccountTile(
             icon: Icons.info_outline,
             title: 'About LPU Navigator',
-            onTap: () async {
-              final url = Uri.parse(
-                'https://docs.google.com/forms/d/e/1FAIpQLSe2vdGNtkyxN1vkdZ8LfvofT_b7fnZdStXbd0EJc9yY4mb3rw/viewform',
+            onTap: () {
+              showDialog(
+                context: context,
+                builder: (context) => AlertDialog(
+                  title: const Text('LPU Navigator'),
+                  content: const Text(
+                    'This app is design to help students and visitors navigate the campus with ease. '
+                    'Find buildings and explore the campus '
+                    'with LPU Navigator.',
+                  ),
+                  actions: [
+                    TextButton(
+                      onPressed: () {
+                        Navigator.pop(context);
+                      },
+                      child: const Text('OK'),
+                    ),
+                  ],
+                ),
               );
-
-              await launchUrl(url, mode: LaunchMode.externalApplication);
             },
           ),
 
