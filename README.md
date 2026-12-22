@@ -15,7 +15,7 @@ LPU Navigator aims to solve this problem by providing a digital representation o
 
 | Home Screen | Search | Building Details |
 |:---:|:---:|:---:|
-| ![Home](screenshots/3.png) | ![Search](screenshots/7.png) | ![BuildingDetail](screenshots/4.png) |
+| ![Home](https://github.com/MohdZaid001/lpu_navigation_Design_Thinking/blob/main/screenshots/3.jpg?raw=true) | ![Search](https://github.com/MohdZaid001/lpu_navigation_Design_Thinking/blob/main/screenshots/4.jpg?raw=true) | ![BuildingDetail](https://github.com/MohdZaid001/lpu_navigation_Design_Thinking/blob/main/screenshots/7.jpg?raw=true) |
 
 ## ✨ Key Features
 
