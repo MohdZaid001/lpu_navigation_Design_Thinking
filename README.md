@@ -11,6 +11,12 @@ New students and visitors often find it difficult to identify campus buildings a
 
 LPU Navigator aims to solve this problem by providing a digital representation of campus buildings and their internal layouts.
 
+## Screenshots
+
+| Home Screen | Search | Building Details |
+|:---:|:---:|:---:|
+| ![Home](screenshots/3.png) | ![Search](screenshots/7.png) | ![BuildingDetail](screenshots/4.png) |
+
 ## ✨ Key Features
 
 - **Interactive Campus Map:** Explore different buildings through a visual campus map.
